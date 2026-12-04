@@ -12,6 +12,7 @@ interface Project {
     description: string;
     stack: string[] | null;
     link: string;
+    demoLink?: string;
     status?: string;
     isPrivate?: boolean;
 }
@@ -71,6 +72,15 @@ const projects: Project[] = [
         isPrivate: true
     },
     {
+        title: "Data By Frames",
+        descriptionKey: "data-by-frames" as const,
+        description: "Real-time Computer Vision & AI engine analyzing live screen capture, video files, and RTSP streams at 1.0x with YOLOv8 ONNX, 2D Kalman tracking, and PyrLK optical flow. Powers broadcast football analytics (18D kits, possession, referees/GKs), urban traffic telemetry with 220 DPI PDF reports, and retail doorway flow & dwell time.",
+        stack: ["Python 3.11", "YOLOv8 ONNX", "OpenCV 5.1", "NumPy 2.4", "FPDF2", "pytest"],
+        link: "#",
+        demoLink: "https://agussantinelli.github.io/Data-By-Frames-Showcase/",
+        isPrivate: true
+    },
+    {
         title: "BuyJugador",
         descriptionKey: "buyjugador" as const,
         description: "Comprehensive retail management system for the gaming sector. Synchronizes inventory and sales across Blazor WASM and WinForms using Repository and Unit of Work patterns.",
@@ -90,15 +100,6 @@ const projects: Project[] = [
         description: "A modern, interactive, and reactive version of the classic Hangman game, conceived as an integrative university project to showcase rigorous software engineering practices.",
         stack: ["TypeScript", "HTML5/CSS3", "Vite", "TDD", "ATDD"],
         link: "https://github.com/martin-ratti/TP-Ahorcado"
-    },
-    {
-        title: "Data By Frames",
-        descriptionKey: "data-by-frames" as const,
-        description: "Real-time Computer Vision & AI engine analyzing live screen capture and video streams to track multiple objects with persistent IDs. Extracts quantitative analytics for urban traffic and sports scenes, including speed estimation, team classification, and 2D homography minimaps.",
-        stack: ["Python 3.11", "OpenCV 5.1", "MediaPipe", "NumPy", "pytest"],
-        link: "#",
-        isPrivate: true,
-        status: "Work in Progress"
     },
     {
         title: "VUELTA F1NAL",
@@ -227,22 +228,34 @@ export default function Projects() {
                                                 {t.projects.wip}
                                             </Box>
                                         )}
-                                        <CardActions sx={{ p: 3, pt: 2 }}>
+                                        <CardActions sx={{ p: 3, pt: 2, justifyContent: 'space-between', flexWrap: 'wrap', gap: 1 }}>
                                             {project.isPrivate ? (
-                                                <Button
-                                                    disabled
-                                                    className="btn-private"
-                                                    startIcon={<Lock size={16} />}
-                                                    sx={{
-                                                        opacity: 0.8,
-                                                        cursor: 'not-allowed !important',
-                                                        textTransform: 'none',
-                                                        fontWeight: 500,
-                                                        gap: 1
-                                                    }}
-                                                >
-                                                    {t.projects.privateRepo}
-                                                </Button>
+                                                <>
+                                                    <Button
+                                                        disabled
+                                                        className="btn-private"
+                                                        startIcon={<Lock size={16} />}
+                                                        sx={{
+                                                            opacity: 0.8,
+                                                            cursor: 'not-allowed !important',
+                                                            textTransform: 'none',
+                                                            fontWeight: 500,
+                                                            gap: 1
+                                                        }}
+                                                    >
+                                                        {t.projects.privateRepo}
+                                                    </Button>
+                                                    {project.demoLink && (
+                                                        <Button
+                                                            disableRipple
+                                                            href={project.demoLink}
+                                                            target="_blank"
+                                                            className="btn-explore"
+                                                        >
+                                                            Showcase <span className="arrow">↗</span>
+                                                        </Button>
+                                                    )}
+                                                </>
                                             ) : (
                                                 <Button
                                                     disableRipple
@@ -258,8 +271,8 @@ export default function Projects() {
                                 </motion.div>
                             </Box>
 
-                            {/* 3-3-2-2-3-2 Layout */}
-                            {(index === 2 || index === 5 || index === 7 || index === 9 || index === 12) && (
+                            {/* 3-3-3-2-2-2 Layout */}
+                            {(index === 2 || index === 5 || index === 8 || index === 10 || index === 12) && (
                                 <Box sx={{ flexBasis: '100%', height: 0, display: { xs: 'none', md: 'block' } }} />
                             )}
                         </React.Fragment>
