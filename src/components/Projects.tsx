@@ -75,7 +75,7 @@ const projects: Project[] = [
         title: "Data By Frames",
         descriptionKey: "data-by-frames" as const,
         description: "Real-time Computer Vision & AI engine analyzing live screen capture, video files, and RTSP streams at 1.0x with YOLOv8 ONNX, 2D Kalman tracking, and PyrLK optical flow. Powers broadcast football analytics (18D kits, possession, referees/GKs), urban traffic telemetry with 220 DPI PDF reports, and retail doorway flow & dwell time.",
-        stack: ["Python 3.11", "YOLOv8 ONNX", "OpenCV 5.1", "NumPy 2.4", "FPDF2", "pytest"],
+        stack: ["Python 3.11", "YOLOv8 ONNX", "OpenCV 5.1", "NumPy 2.4", "FPDF2"],
         link: "#",
         demoLink: "https://agussantinelli.github.io/Data-By-Frames-Showcase/",
         isPrivate: true
