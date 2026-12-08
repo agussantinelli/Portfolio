@@ -7,31 +7,31 @@ import './styles/Skills.css';
 const skills = [
     {
         category: 'Languages & Core',
-        items: ['TypeScript', 'JavaScript', 'C#', 'Java', 'SQL', 'HTML', 'CSS']
+        items: ['TypeScript', 'JavaScript', 'C#', 'Java', 'Python', 'SQL', 'HTML', 'CSS']
     },
     {
         category: 'Backend & Infrastructure',
-        items: ['Node.js', 'Hono', 'Express', 'ASP.NET Core', 'Spring Boot', 'Jakarta EE']
+        items: ['Node.js', 'Fastify', 'Hono', 'Express', 'ASP.NET Core', 'Spring Boot', 'Jakarta EE']
     },
     {
-        category: 'Frontend & Mobile',
-        items: ['React', 'Astro', 'Next.js', 'Angular', 'React Native', 'Blazor WASM', 'Windows Forms']
+        category: 'Frontend, Mobile & Desktop',
+        items: ['React', 'Astro', 'Next.js', 'Angular', 'React Native', 'WinUI 3', '.NET MAUI', 'Blazor WASM', 'Windows Forms']
     },
     {
         category: 'UI & State',
-        items: ['Nanostores', 'Zustand', 'Material UI', 'CSS Modules', 'Sileo']
+        items: ['TanStack Query', 'Nanostores', 'Zustand', 'Material UI', 'CSS Modules']
     },
     {
         category: 'Strategy, Architecture & Logic',
-        items: ['Clean Architecture', '7-File Blueprint', 'Islands Architecture', 'Modular Monolith', 'Zod (Strict)', 'JWT (Auth)', 'OpenAPI (Swagger)']
+        items: ['Clean Architecture', 'MVVM', 'Minimal APIs', '7-File Blueprint', 'Islands Architecture', 'Modular Monolith', 'Zod (Strict)', 'JWT / JWE (Auth)', 'OpenAPI (Swagger)']
     },
     {
         category: 'Databases & ORMs',
-        items: ['PostgreSQL', 'MySQL', 'SQL Server', 'Prisma', 'Drizzle ORM', 'EF Core', 'Hibernate', 'ADO.NET']
+        items: ['PostgreSQL', 'MySQL', 'SQL Server', 'SQLite', 'Prisma', 'Drizzle ORM', 'EF Core', 'Hibernate', 'ADO.NET']
     },
     {
         category: 'Testing Ecosystem',
-        items: ['Playwright (E2E)', 'Cypress (E2E)', 'Vitest', 'MSW', 'Faker.js', 'Jest', 'xUnit', 'Jasmine', 'Karma','JUnit', 'Mockito']
+        items: ['Playwright (E2E)', 'Cypress (E2E)', 'Vitest', 'MSW', 'Testing Library', 'Jest', 'xUnit', 'Moq', 'pytest', 'JUnit', 'Mockito', 'Jasmine', 'Karma']
     },
     {
         category: 'DevOps & Deployment',

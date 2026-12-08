@@ -22,7 +22,7 @@ const projects: Project[] = [
         title: "FinanzApp",
         descriptionKey: "finanzapp" as const,
         description: "The definitive wealth dashboard for the Argentine investor. Consolidates assets (Crypto, stocks, CEDEARs, bonds) with real-time ARS/USD valuation, integrating AI for intelligent financial data parsing.",
-        stack: ["Next.js 16", "ASP.NET Core 9", "EF Core", "React", "OpenRouter API"],
+        stack: ["React 19", "ASP.NET Core 10", "EF Core 10", "SQL Server", "OpenRouter API"],
         link: "#",
         isPrivate: true
     },
@@ -88,6 +88,14 @@ const projects: Project[] = [
         link: "https://github.com/agussantinelli/ProyectoIDE-BuyJugador"
     },
     {
+        title: "FinanzApp Desktop",
+        descriptionKey: "finanzapp_desktop" as const,
+        description: "100% offline-first, Zero-Knowledge wealth manager for Windows 11. Built on .NET 10, WinUI 3, and local SQLite with dual ARS/USD valuation, latent & realized P&L, portfolio rebalance simulator, annual tax summary (AR), Windows Hello lock, Toast price alerts, and 208 automated tests.",
+        stack: ["WinUI 3", ".NET 10", "SQLite", "EF Core 10", "QuestPDF"],
+        link: "#",
+        isPrivate: true
+    },
+    {
         title: "ImpulsaMe",
         descriptionKey: "impulsame" as const,
         description: "Secure community-driven crowdfunding platform. Implements a robust project lifecycle state machine and a handcrafted JDBC persistence layer for optimized performance.",
@@ -118,19 +126,10 @@ const projects: Project[] = [
         status: "Work in Progress"
     },
     {
-        title: "FinanzApp Desktop",
-        descriptionKey: "finanzapp_desktop" as const,
-        description: "High-performance wealth & asset management implementation for Windows 11. Centralizes multi-currency portfolios into a native core driven by SQL Server, delivering real-time analytics with premium Mica & Acrylic UI.",
-        stack: ["WinUI 3", "C#", "EF Core", "SQL Server"],
-        link: "#",
-        isPrivate: true,
-        status: "Work in Progress"
-    },
-    {
         title: "GradeSync Desktop",
         descriptionKey: "gradesync" as const,
         description: "High-end academic management system engineered with .NET MAUI. Automates complex grade calculations and performance tracking, transforming academic data into intuitive visual insights with local SQLite persistence.",
-        stack: [".NET MAUI", "C#", "EF Core", "SQL Server"],
+        stack: [".NET MAUI", "C#", "EF Core", "SQLite"],
         link: "https://github.com/agussantinelli/GradeSync-Desktop",
         status: "Work in Progress"
     }
@@ -271,8 +270,8 @@ export default function Projects() {
                                 </motion.div>
                             </Box>
 
-                            {/* 3-3-3-2-2-2 Layout */}
-                            {(index === 2 || index === 5 || index === 8 || index === 10 || index === 12) && (
+                            {/* 3-3-3-3-3 Layout (12 finished + 3 WIP) */}
+                            {(index === 2 || index === 5 || index === 8 || index === 11) && (
                                 <Box sx={{ flexBasis: '100%', height: 0, display: { xs: 'none', md: 'block' } }} />
                             )}
                         </React.Fragment>
