@@ -47,7 +47,7 @@ const skills = [
     },
     {
         category: 'Computer Vision & AI',
-        items: ['OpenCV', 'YOLOv8 (ONNX)', 'MediaPipe', 'NumPy']
+        items: ['OpenCV', 'MediaPipe', 'NumPy']
     }
 ];
 
