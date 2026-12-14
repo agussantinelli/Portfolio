@@ -252,7 +252,7 @@ export default function Projects() {
                                         {t.projects.wip}
                                     </Box>
                                 )}
-                                <CardActions sx={{ p: 3, pt: 2, justifyContent: 'space-between', flexWrap: 'wrap', gap: 1 }}>
+                                <CardActions className="project-card-actions" sx={{ p: 3, py: 2, justifyContent: 'space-between', flexWrap: 'wrap', gap: 1 }}>
                                     {project.isPrivate ? (
                                         <>
                                             <Button
