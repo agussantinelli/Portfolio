@@ -25,6 +25,8 @@ export const translations = {
             titleHighlight: 'Projects',
             explore: 'Explore Code',
             wip: 'Work in Progress',
+            completedSection: 'Completed Projects',
+            wipSection: 'Currently in Development',
             stackUndefined: 'Stack not defined yet',
             privateRepo: 'Private Repository',
             descriptions: {
@@ -92,6 +94,8 @@ export const translations = {
             titleHighlight: 'Destacados',
             explore: 'Ver Código',
             wip: 'En Desarrollo',
+            completedSection: 'Proyectos Terminados',
+            wipSection: 'En Desarrollo',
             stackUndefined: 'Stack no definido aún',
             privateRepo: 'Repositorio Privado',
             descriptions: {

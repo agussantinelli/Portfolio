@@ -138,6 +138,136 @@ const projects: Project[] = [
 export default function Projects() {
     const { language, t } = useLanguage();
 
+    // Finished and Work-in-Progress projects are rendered in separate grids so they never share a row.
+    const finishedProjects = projects.filter((project) => !project.status);
+    const wipProjects = projects.filter((project) => Boolean(project.status));
+
+    const renderProjectGrid = (items: Project[]) => (
+        <Box
+            sx={{
+                display: 'flex',
+                flexWrap: 'wrap',
+                gap: 3,
+                justifyContent: 'center',
+                width: '100%',
+            }}
+        >
+            {items.map((project, index) => (
+                <Box
+                    key={project.title}
+                    sx={{
+                        flex: {
+                            xs: '1 1 100%',
+                            sm: '1 1 calc(50% - 12px)',
+                            md: '0 1 calc(33.333% - 16px)',
+                        },
+                        maxWidth: {
+                            xs: '100%',
+                            sm: 'calc(50% - 12px)',
+                            md: 'calc(33.333% - 16px)',
+                        },
+                        minWidth: {
+                            xs: '100%',
+                            sm: 'calc(50% - 12px)',
+                            md: 'calc(33.333% - 16px)',
+                        },
+                    }}
+                >
+                    <m.div
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.35, delay: (index % 3) * 0.06 }}
+                        viewport={{ once: true, amount: 0.08 }}
+                        style={{ display: 'flex', width: '100%', height: '100%' }}
+                    >
+                        <Card
+                            elevation={0}
+                            className="project-card"
+                        >
+                            <CardContent sx={{ flexGrow: 1, p: 3, pb: 1 }}>
+                                <Typography
+                                    variant="h5"
+                                    className="project-card-title"
+                                >
+                                    {project.title}
+                                </Typography>
+                                <Typography
+                                    variant="body2"
+                                    className="project-card-desc"
+                                >
+                                    {language === 'en' ? project.description : t.projects.descriptions[project.descriptionKey]}
+                                </Typography>
+                                <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 0.8 }}>
+                                    {project.stack ? (
+                                        project.stack.map((tech) => (
+                                            <Chip
+                                                key={tech}
+                                                label={tech}
+                                                size="small"
+                                                className="tech-chip"
+                                            />
+                                        ))
+                                    ) : (
+                                        <Chip
+                                            label={t.projects.stackUndefined}
+                                            size="small"
+                                            className="tech-chip"
+                                            sx={{ fontStyle: 'italic', opacity: 0.7 }}
+                                        />
+                                    )}
+                                </Box>
+                            </CardContent>
+                            {project.status && (
+                                <Box className="wip-badge">
+                                    {t.projects.wip}
+                                </Box>
+                            )}
+                            <CardActions sx={{ p: 3, pt: 2, justifyContent: 'space-between', flexWrap: 'wrap', gap: 1 }}>
+                                {project.isPrivate ? (
+                                    <>
+                                        <Button
+                                            disabled
+                                            className="btn-private"
+                                            startIcon={<Lock size={16} />}
+                                            sx={{
+                                                opacity: 0.8,
+                                                cursor: 'not-allowed !important',
+                                                textTransform: 'none',
+                                                fontWeight: 500,
+                                                gap: 1
+                                            }}
+                                        >
+                                            {t.projects.privateRepo}
+                                        </Button>
+                                        {project.demoLink && (
+                                            <Button
+                                                disableRipple
+                                                href={project.demoLink}
+                                                target="_blank"
+                                                className="btn-explore"
+                                            >
+                                                Showcase <span className="arrow">↗</span>
+                                            </Button>
+                                        )}
+                                    </>
+                                ) : (
+                                    <Button
+                                        disableRipple
+                                        href={project.link}
+                                        target="_blank"
+                                        className="btn-explore"
+                                    >
+                                        {t.projects.explore} <span className="arrow">↗</span>
+                                    </Button>
+                                )}
+                            </CardActions>
+                        </Card>
+                    </m.div>
+                </Box>
+            ))}
+        </Box>
+    );
+
     return (
         <Box component="section" id="projects" className="projects-section">
             <Container maxWidth="lg">
@@ -148,135 +278,19 @@ export default function Projects() {
                     {t.projects.title} <span>{t.projects.titleHighlight}</span>
                 </Typography>
 
-                <Box
-                    sx={{
-                        display: 'flex',
-                        flexWrap: 'wrap',
-                        gap: 3,
-                        justifyContent: 'center',
-                        width: '100%',
-                    }}
-                >
-                    {projects.map((project, index) => (
-                        <React.Fragment key={index}>
-                            <Box
-                                sx={{
-                                    flex: {
-                                        xs: '1 1 100%',           // Móvil: 1 por fila
-                                        sm: '1 1 calc(50% - 12px)',  // Tablet: 2 por fila
-                                        md: '0 1 calc(33.333% - 16px)', // Desktop: 3 por fila
-                                    },
-                                    maxWidth: {
-                                        xs: '100%',
-                                        sm: 'calc(50% - 12px)',
-                                        md: 'calc(33.333% - 16px)',
-                                    },
-                                    minWidth: {
-                                        xs: '100%',
-                                        sm: 'calc(50% - 12px)',
-                                        md: 'calc(33.333% - 16px)',
-                                    },
-                                }}
-                            >
-                                <m.div
-                                    initial={{ opacity: 0, y: 20 }}
-                                    whileInView={{ opacity: 1, y: 0 }}
-                                    transition={{ duration: 0.35, delay: (index % 3) * 0.06 }}
-                                    viewport={{ once: true, amount: 0.08 }}
-                                    style={{ display: 'flex', width: '100%' }}
-                                >
-                                    <Card
-                                        elevation={0}
-                                        className="project-card"
-                                    >
-                                        <CardContent sx={{ flexGrow: 1, p: 3, pb: 1 }}>
-                                            <Typography
-                                                variant="h5"
-                                                className="project-card-title"
-                                            >
-                                                {project.title}
-                                            </Typography>
-                                            <Typography
-                                                variant="body2"
-                                                className="project-card-desc"
-                                            >
-                                                {language === 'en' ? project.description : t.projects.descriptions[project.descriptionKey]}
-                                            </Typography>
-                                            <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 0.8 }}>
-                                                {project.stack ? (
-                                                    project.stack.map((tech) => (
-                                                        <Chip
-                                                            key={tech}
-                                                            label={tech}
-                                                            size="small"
-                                                            className="tech-chip"
-                                                        />
-                                                    ))
-                                                ) : (
-                                                    <Chip
-                                                        label={t.projects.stackUndefined}
-                                                        size="small"
-                                                        className="tech-chip"
-                                                        sx={{ fontStyle: 'italic', opacity: 0.7 }}
-                                                    />
-                                                )}
-                                            </Box>
-                                        </CardContent>
-                                        {project.status && (
-                                            <Box className="wip-badge">
-                                                {t.projects.wip}
-                                            </Box>
-                                        )}
-                                        <CardActions sx={{ p: 3, pt: 2, justifyContent: 'space-between', flexWrap: 'wrap', gap: 1 }}>
-                                            {project.isPrivate ? (
-                                                <>
-                                                    <Button
-                                                        disabled
-                                                        className="btn-private"
-                                                        startIcon={<Lock size={16} />}
-                                                        sx={{
-                                                            opacity: 0.8,
-                                                            cursor: 'not-allowed !important',
-                                                            textTransform: 'none',
-                                                            fontWeight: 500,
-                                                            gap: 1
-                                                        }}
-                                                    >
-                                                        {t.projects.privateRepo}
-                                                    </Button>
-                                                    {project.demoLink && (
-                                                        <Button
-                                                            disableRipple
-                                                            href={project.demoLink}
-                                                            target="_blank"
-                                                            className="btn-explore"
-                                                        >
-                                                            Showcase <span className="arrow">↗</span>
-                                                        </Button>
-                                                    )}
-                                                </>
-                                            ) : (
-                                                <Button
-                                                    disableRipple
-                                                    href={project.link}
-                                                    target="_blank"
-                                                    className="btn-explore"
-                                                >
-                                                    {t.projects.explore} <span className="arrow">↗</span>
-                                                </Button>
-                                            )}
-                                        </CardActions>
-                                    </Card>
-                                </m.div>
-                            </Box>
+                {renderProjectGrid(finishedProjects)}
 
-                            {/* 3-3-3-3-3 Layout (12 finished + 3 WIP) */}
-                            {(index === 2 || index === 5 || index === 8 || index === 11) && (
-                                <Box sx={{ flexBasis: '100%', height: 0, display: { xs: 'none', md: 'block' } }} />
-                            )}
-                        </React.Fragment>
-                    ))}
-                </Box>
+                {wipProjects.length > 0 && (
+                    <>
+                        <Box className="projects-group-divider" aria-label={t.projects.wipSection}>
+                            <span className="projects-group-line" />
+                            <span className="projects-group-pill">{t.projects.wipSection}</span>
+                            <span className="projects-group-line" />
+                        </Box>
+
+                        {renderProjectGrid(wipProjects)}
+                    </>
+                )}
             </Container>
         </Box>
     );
