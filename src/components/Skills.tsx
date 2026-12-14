@@ -18,10 +18,6 @@ const skills = [
         items: ['React', 'Astro', 'Next.js', 'Angular', 'React Native', 'WinUI 3', 'Blazor WASM', 'Windows Forms']
     },
     {
-        category: 'UI & State',
-        items: ['TanStack Query', 'Nanostores', 'Zustand', 'Material UI', 'CSS Modules']
-    },
-    {
         category: 'Strategy, Architecture & Logic',
         items: ['Clean Architecture', 'MVVM', 'Minimal APIs', '7-File Blueprint', 'Islands Architecture', 'Modular Monolith', 'Zod (Strict)', 'JWT / JWE (Auth)', 'OpenAPI (Swagger)']
     },
@@ -32,6 +28,10 @@ const skills = [
     {
         category: 'Testing Ecosystem',
         items: ['Playwright (E2E)', 'Cypress (E2E)', 'Vitest', 'MSW', 'Testing Library', 'Jest', 'xUnit', 'Moq', 'pytest', 'JUnit', 'Mockito', 'Jasmine', 'Karma']
+    },
+    {
+        category: 'UI & State',
+        items: ['TanStack Query', 'Nanostores', 'Zustand', 'Material UI', 'CSS Modules']
     },
     {
         category: 'DevOps & Deployment',
@@ -64,13 +64,13 @@ export default function Skills() {
                 >
                     {t.skills.title} <span>&</span> {t.skills.subtitle}
                 </Typography>
-                <Grid container spacing={{ xs: 2, md: 4 }} justifyContent="center">
+                <Grid container spacing={{ xs: 2, md: 3 }} justifyContent="center">
                     {skills.map((skillGroup, index) => (
-                        <Grid size={{ xs: 12, sm: 6, md: 3 }} key={index}>
+                        <Grid size={{ xs: 12, sm: 6, md: 4 }} key={index}>
                             <m.div
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
-                                transition={{ duration: 0.35, delay: (index % 4) * 0.05 }}
+                                transition={{ duration: 0.35, delay: (index % 3) * 0.06 }}
                                 viewport={{ once: true, amount: 0.1 }}
                                 className="skill-card"
                             >

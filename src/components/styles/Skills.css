@@ -63,23 +63,25 @@
 
 .skill-list {
     display: flex;
-    flex-direction: column;
-    gap: 10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9px;
     width: 100%;
 }
 
 .skill-item {
     background: rgba(255, 255, 255, 0.03);
-    color: var(--color-slate);
+    color: var(--color-slate-light);
     border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 8px;
-    padding: 10px 12px;
+    border-radius: 999px;
+    padding: 7px 14px;
     font-weight: 500;
     text-align: center;
-    width: 100%;
+    width: auto;
     transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
     cursor: default;
-    font-size: 0.9rem;
+    font-size: 0.875rem;
 }
 
 .skill-card:hover .skill-item {
@@ -91,7 +93,7 @@
     background: var(--color-blue-primary) !important;
     color: var(--color-white) !important;
     border-color: var(--color-blue-primary) !important;
-    transform: translateX(3px);
+    transform: translateY(-2px);
 }
 
 @media (max-width: 768px) {
