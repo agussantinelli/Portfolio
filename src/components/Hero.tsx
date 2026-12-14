@@ -1,6 +1,6 @@
 'use client';
 import { Box, Typography, Button, Container, Stack } from '@mui/material';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { useLanguage } from '@/context/LanguageContext';
 import './styles/Hero.css';
 
@@ -10,11 +10,11 @@ export default function Hero() {
     return (
         <Box component="section" id="home" className="hero-section">
             <Container maxWidth="lg">
-                <motion.div
-                    initial={{ opacity: 0, y: 30 }}
+                <m.div
+                    initial={{ opacity: 1, y: 12 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.8, ease: "easeOut" }}
-                    className="hero-content-wrapper" // Nueva clase contenedora
+                    transition={{ duration: 0.35, ease: "easeOut" }}
+                    className="hero-content-wrapper"
                 >
                     {/* Nombre */}
                     <Typography
@@ -73,7 +73,7 @@ export default function Hero() {
                             {t.hero.contactButton}
                         </Button>
                     </Stack>
-                </motion.div>
+                </m.div>
             </Container>
         </Box>
     );

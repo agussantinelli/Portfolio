@@ -1,6 +1,6 @@
 'use client';
 import { Box, Container, Typography, Grid } from '@mui/material';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { useLanguage } from '@/context/LanguageContext';
 import './styles/Skills.css';
 
@@ -64,14 +64,14 @@ export default function Skills() {
                 >
                     {t.skills.title} <span>&</span> {t.skills.subtitle}
                 </Typography>
-                <Grid container spacing={4} justifyContent="center">
+                <Grid container spacing={{ xs: 2, md: 4 }} justifyContent="center">
                     {skills.map((skillGroup, index) => (
                         <Grid size={{ xs: 12, sm: 6, md: 3 }} key={index}>
-                            <motion.div
-                                initial={{ opacity: 0, y: 30 }}
+                            <m.div
+                                initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
-                                transition={{ duration: 0.5, delay: index * 0.1 }}
-                                viewport={{ once: true }}
+                                transition={{ duration: 0.35, delay: (index % 4) * 0.05 }}
+                                viewport={{ once: true, amount: 0.1 }}
                                 className="skill-card"
                             >
                                 <Typography className="skill-category">
@@ -85,7 +85,7 @@ export default function Skills() {
                                         </div>
                                     ))}
                                 </div>
-                            </motion.div>
+                            </m.div>
                         </Grid>
                     ))}
                 </Grid>

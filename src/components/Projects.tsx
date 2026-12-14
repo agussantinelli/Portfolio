@@ -1,7 +1,7 @@
 'use client';
 import React from 'react';
 import { Box, Container, Typography, Card, CardContent, CardActions, Button, Chip } from '@mui/material';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { Lock } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import './styles/Projects.css';
@@ -178,11 +178,11 @@ export default function Projects() {
                                     },
                                 }}
                             >
-                                <motion.div
-                                    initial={{ opacity: 0, y: 30 }}
+                                <m.div
+                                    initial={{ opacity: 0, y: 20 }}
                                     whileInView={{ opacity: 1, y: 0 }}
-                                    transition={{ duration: 0.6, delay: index * 0.1 }}
-                                    viewport={{ once: true }}
+                                    transition={{ duration: 0.35, delay: (index % 3) * 0.06 }}
+                                    viewport={{ once: true, amount: 0.08 }}
                                     style={{ display: 'flex', width: '100%' }}
                                 >
                                     <Card
@@ -267,7 +267,7 @@ export default function Projects() {
                                             )}
                                         </CardActions>
                                     </Card>
-                                </motion.div>
+                                </m.div>
                             </Box>
 
                             {/* 3-3-3-3-3 Layout (12 finished + 3 WIP) */}

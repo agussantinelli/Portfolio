@@ -1,7 +1,7 @@
 'use client';
 import React, { useState, useRef } from 'react';
 import { Box, TextField, Button, Typography, Alert, Fade } from '@mui/material';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import emailjs from '@emailjs/browser';
 import { useLanguage } from '@/context/LanguageContext';
 import { Send, CheckCircle2, AlertCircle } from 'lucide-react';
@@ -55,7 +55,7 @@ export default function ContactForm() {
 
     if (status === 'success') {
         return (
-            <motion.div
+            <m.div
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
                 className="contact-success-view"
@@ -74,7 +74,7 @@ export default function ContactForm() {
                 >
                     Back to Form
                 </Button>
-            </motion.div>
+            </m.div>
         );
     }
 

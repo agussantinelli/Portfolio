@@ -1,21 +1,34 @@
 'use client';
 import { AppBar, Toolbar, Typography, Button, Stack, Container, Box, IconButton, useScrollTrigger, Drawer, List, ListItem, ListItemButton, ListItemText, Select, MenuItem } from '@mui/material';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { useState } from 'react';
-import MenuIcon from '@mui/icons-material/Menu';
-import CloseIcon from '@mui/icons-material/Close';
-import LanguageIcon from '@mui/icons-material/Language';
-import ReactCountryFlag from 'react-country-flag';
+import { Menu, X, Globe } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import './styles/Navbar.css';
+
+const UsFlag = ({ size = '1.2em' }: { size?: string }) => (
+    <svg viewBox="0 0 640 480" width={size} height={size} style={{ borderRadius: 2, flexShrink: 0 }} aria-hidden="true">
+        <path fill="#bd3d44" d="M0 0h640v480H0" />
+        <path stroke="#fff" strokeWidth="37" d="M0 55.3h640M0 129h640M0 203h640M0 277h640M0 351h640M0 425h640" />
+        <path fill="#192f5d" d="M0 0h364.8v258.5H0" />
+    </svg>
+);
+
+const ArFlag = ({ size = '1.2em' }: { size?: string }) => (
+    <svg viewBox="0 0 640 480" width={size} height={size} style={{ borderRadius: 2, flexShrink: 0 }} aria-hidden="true">
+        <path fill="#74acdf" d="M0 0h640v480H0z" />
+        <path fill="#fff" d="M0 160h640v160H0z" />
+        <circle cx="320" cy="240" r="36" fill="#f6b40e" />
+    </svg>
+);
 
 
 
 const NavButton = ({ name, href, index }: { name: string, href: string, index: number }) => (
-    <motion.div
-        initial={{ opacity: 0, y: -20 }}
+    <m.div
+        initial={{ opacity: 0, y: -12 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, delay: index * 0.1 }}
+        transition={{ duration: 0.25, delay: index * 0.04 }}
     >
         <Button
             href={href}
@@ -23,7 +36,7 @@ const NavButton = ({ name, href, index }: { name: string, href: string, index: n
         >
             {name}
         </Button>
-    </motion.div>
+    </m.div>
 );
 
 export default function Navbar() {
@@ -55,8 +68,8 @@ export default function Navbar() {
                 <Typography className="brand-text font-geist-pixel">
                     AGUSTÍN <span>SANTINELLI</span>
                 </Typography>
-                <IconButton className="close-drawer-btn">
-                    <CloseIcon />
+                <IconButton className="close-drawer-btn" aria-label="Close navigation menu">
+                    <X size={22} />
                 </IconButton>
             </Box>
             <List className="mobile-drawer-list">
@@ -81,13 +94,13 @@ export default function Navbar() {
                 >
                     <MenuItem value="en">
                         <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-                            <ReactCountryFlag countryCode="US" svg style={{ width: '1.5em', height: '1.5em' }} />
+                            <UsFlag size="1.5em" />
                             <span>English</span>
                         </Box>
                     </MenuItem>
                     <MenuItem value="es">
                         <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-                            <ReactCountryFlag countryCode="AR" svg style={{ width: '1.5em', height: '1.5em' }} />
+                            <ArFlag size="1.5em" />
                             <span>Español</span>
                         </Box>
                     </MenuItem>
@@ -119,10 +132,10 @@ export default function Navbar() {
             >
                 <Container maxWidth="lg">
                     <Toolbar sx={{ justifyContent: 'space-between', py: trigger ? 1 : 2 }}>
-                        <motion.div
-                            initial={{ opacity: 0, x: -20 }}
+                        <m.div
+                            initial={{ opacity: 0, x: -16 }}
                             animate={{ opacity: 1, x: 0 }}
-                            transition={{ duration: 0.6 }}
+                            transition={{ duration: 0.3 }}
                         >
                             <Typography
                                 variant="h5"
@@ -132,7 +145,7 @@ export default function Navbar() {
                             >
                                 AGUSTÍN  <span> SANTINELLI</span>
                             </Typography>
-                        </motion.div>
+                        </m.div>
 
                         <Stack direction="row" spacing={1} sx={{ display: { xs: 'none', md: 'flex' }, alignItems: 'center' }}>
                             {navItems.map((item, index) => (
@@ -140,7 +153,7 @@ export default function Navbar() {
                             ))}
 
                             <Box className="language-selector">
-                                <LanguageIcon sx={{ fontSize: '1.1rem', color: 'var(--color-slate)', mr: 0.5 }} />
+                                <Globe size={16} style={{ color: 'var(--color-slate)', marginRight: 6 }} />
                                 <Select
                                     value={language}
                                     onChange={(e) => setLanguage(e.target.value as 'en' | 'es')}
@@ -154,23 +167,23 @@ export default function Navbar() {
                                 >
                                     <MenuItem value="en">
                                         <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.75 }}>
-                                            <ReactCountryFlag countryCode="US" svg style={{ width: '1.2em', height: '1.2em' }} />
+                                            <UsFlag size="1.2em" />
                                             <span>EN</span>
                                         </Box>
                                     </MenuItem>
                                     <MenuItem value="es">
                                         <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.75 }}>
-                                            <ReactCountryFlag countryCode="AR" svg style={{ width: '1.2em', height: '1.2em' }} />
+                                            <ArFlag size="1.2em" />
                                             <span>ES</span>
                                         </Box>
                                     </MenuItem>
                                 </Select>
                             </Box>
 
-                            <motion.div
-                                initial={{ opacity: 0, scale: 0.8 }}
+                            <m.div
+                                initial={{ opacity: 0, scale: 0.92 }}
                                 animate={{ opacity: 1, scale: 1 }}
-                                transition={{ duration: 0.5, delay: 0.4 }}
+                                transition={{ duration: 0.25, delay: 0.16 }}
                             >
                                 <Button
                                     variant="outlined"
@@ -180,15 +193,16 @@ export default function Navbar() {
                                 >
                                     {t.nav.resume}
                                 </Button>
-                            </motion.div>
+                            </m.div>
                         </Stack>
 
                         <IconButton
                             className="mobile-menu-btn"
                             sx={{ display: { xs: 'flex', md: 'none' } }}
                             onClick={handleDrawerToggle}
+                            aria-label="Open navigation menu"
                         >
-                            <MenuIcon />
+                            <Menu size={24} />
                         </IconButton>
                     </Toolbar>
                 </Container>

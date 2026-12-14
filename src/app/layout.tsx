@@ -5,6 +5,7 @@ import { ThemeProvider } from '@mui/material/styles';
 import CssBaseline from '@mui/material/CssBaseline';
 import theme from '@/theme';
 import { LanguageProvider } from '@/context/LanguageContext';
+import MotionProvider from '@/components/MotionProvider';
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -27,7 +28,9 @@ export default function RootLayout({
           <ThemeProvider theme={theme}>
             <CssBaseline />
             <LanguageProvider>
-              {children}
+              <MotionProvider>
+                {children}
+              </MotionProvider>
             </LanguageProvider>
           </ThemeProvider>
         </AppRouterCacheProvider>

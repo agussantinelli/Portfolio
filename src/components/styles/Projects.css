@@ -3,6 +3,8 @@
     background: var(--color-black);
     position: relative;
     overflow: hidden;
+    content-visibility: auto;
+    contain-intrinsic-size: auto 1800px;
 }
 
 /* Fondo decorativo */
@@ -37,9 +39,7 @@
 
 /* --- CARD --- */
 .project-card {
-    background: rgba(255, 255, 255, 0.02);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
+    background: rgba(15, 23, 42, 0.55);
     color: var(--color-white);
     /* Tamaño consistente con flexibilidad */
     min-height: 450px;
@@ -52,7 +52,7 @@
     border: 1px solid rgba(255, 255, 255, 0.06);
     overflow: hidden;
     position: relative;
-    transition: all 0.3s ease-out;
+    transition: transform 0.25s ease-out, border-color 0.25s ease-out, background-color 0.25s ease-out, box-shadow 0.25s ease-out;
 }
 
 /* HOVER: Celeste suave y borde brillante */
@@ -88,9 +88,8 @@
     letter-spacing: 0.08em;
     border: 1px solid rgba(250, 204, 21, 0.25);
     text-transform: uppercase;
-    backdrop-filter: blur(8px);
     box-shadow: 0 2px 8px rgba(250, 204, 21, 0.1);
-    transition: all 0.3s ease;
+    transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .wip-badge:hover {
