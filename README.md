@@ -18,10 +18,11 @@
 
 
 <div align="center">
-    <img src="https://img.shields.io/badge/Next.js-15+-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js Badge"/>
+    <img src="https://img.shields.io/badge/Next.js-16+-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js Badge"/>
+    <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Badge"/>
     <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript Badge"/>
-    <img src="https://img.shields.io/badge/Material%20UI-6-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="MUI Badge"/>
-    <img src="https://img.shields.io/badge/Framer%20Motion-11-F01F7A?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion Badge"/>
+    <img src="https://img.shields.io/badge/Material%20UI-7-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="MUI Badge"/>
+    <img src="https://img.shields.io/badge/Framer%20Motion-12-F01F7A?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion Badge"/>
     <img src="https://img.shields.io/badge/Lucide%20React-000000?style=for-the-badge&logo=lucide&logoColor=white" alt="Lucide Badge"/>
     <img src="https://img.shields.io/badge/Mode-Dark-0a192f?style=for-the-badge" alt="Dark Mode Badge"/>
     <a href="https://github.com/agussantinelli/Portfolio/actions/workflows/deploy.yml" target="_blank">
@@ -60,23 +61,23 @@
     <tbody>
         <tr>
             <td><strong>Framework</strong></td>
-            <td>Next.js 15+ (App Router)</td>
-            <td>Generación estática (SSG) para SEO y performance.</td>
+            <td>Next.js 16+ (App Router) & React 19</td>
+            <td>Generación estática (SSG / <code>output: 'export'</code>) para SEO y performance.</td>
         </tr>
         <tr>
             <td><strong>UI Kit</strong></td>
-            <td>Material UI (MUI) 6+</td>
+            <td>Material UI (MUI) 7+</td>
             <td>Librería de componentes profesionales y accesibles.</td>
         </tr>
         <tr>
             <td><strong>Estilos</strong></td>
             <td>Emotion / CSS Modules</td>
-            <td>Manejo de estilos basado en componentes.</td>
+            <td>Manejo de estilos modular con soporte responsive mobile-first.</td>
         </tr>
         <tr>
             <td><strong>Animaciones</strong></td>
-            <td>Framer Motion</td>
-            <td>Interacciones fluidas y transiciones premium.</td>
+            <td>Framer Motion 12 (<code>LazyMotion</code>)</td>
+            <td>Interacciones fluidas con carga diferida de runtime para reducir el bundle.</td>
         </tr>
         <tr>
             <td><strong>Iconos</strong></td>
@@ -119,18 +120,18 @@
         </tr>
         <tr>
             <td><strong>Performance</strong></td>
-            <td>Static Rendering</td>
-            <td>Carga instantánea y optimización SEO para buscadores.</td>
+            <td>Static Rendering & LazyMotion</td>
+            <td>Exportación estática, <code>content-visibility: auto</code> y cero <code>backdrop-filter</code> pesado en grillas.</td>
         </tr>
         <tr>
             <td><strong>Interacción</strong></td>
-            <td>Framer Motion</td>
-            <td>Feedback visual premium y transiciones suaves entre secciones.</td>
+            <td>Framer Motion & Bilingüe (ES/EN)</td>
+            <td>Cambio de idioma instantáneo, transiciones suaves y descarga directa de CV.</td>
         </tr>
         <tr>
             <td><strong>Contenido</strong></td>
-            <td>Showcase Dinámico</td>
-            <td>Visualización clara de proyectos con filtrado por tecnologías.</td>
+            <td>Showcase Auto-Balanceado</td>
+            <td>Separación entre proyectos terminados y en desarrollo con distribución automática de filas y chips responsive.</td>
         </tr>
         <tr>
             <td><strong>Comunicación</strong></td>
