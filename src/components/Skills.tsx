@@ -15,7 +15,7 @@ const skills = [
     },
     {
         category: 'Frontend, Mobile & Desktop',
-        items: ['React', 'Astro', 'Next.js', 'Angular', 'React Native', 'WinUI 3', '.NET MAUI', 'Blazor WASM', 'Windows Forms']
+        items: ['React', 'Astro', 'Next.js', 'Angular', 'React Native', 'WinUI 3', 'Blazor WASM', 'Windows Forms']
     },
     {
         category: 'UI & State',
