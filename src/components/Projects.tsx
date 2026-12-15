@@ -35,14 +35,6 @@ const projects: Project[] = [
         isPrivate: true
     },
     {
-        title: "EstacionAR",
-        descriptionKey: "estacionar" as const,
-        description: "Urban mobility platform transforming parking reservations. Digitalizes traditional operations through real-time geocoding and seamless regional payment integration.",
-        stack: ["React Native", "Node.js", "Docker", "OpenStreetMap API", "Expo"],
-        link: "#",
-        isPrivate: true,
-    },
-    {
         title: "Sysacad Next",
         descriptionKey: "sysacad" as const,
         description: "High-scale reengineering of the legacy UTN academic portal. Eliminates bureaucratic friction through a reactive architecture managing complex academic rules and peak concurrency.",
@@ -110,6 +102,23 @@ const projects: Project[] = [
         link: "https://github.com/martin-ratti/TP-Ahorcado"
     },
     {
+        title: "EstacionAR",
+        descriptionKey: "estacionar" as const,
+        description: "Native Android parking reservation ecosystem migrated from React Native to Kotlin + Jetpack Compose for peak performance, backed by a 15-module Express 5 + Prisma API. Features hybrid Google Maps/OSM, Mercado Pago, Google Wallet, CameraX QR check-in/out, FCM, and AES-256-GCM offline resilience.",
+        stack: ["Kotlin", "Jetpack Compose", "Express 5", "Prisma", "PostgreSQL"],
+        link: "#",
+        status: "Work in Progress",
+        isPrivate: true
+    },
+    {
+        title: "GradeSync Desktop",
+        descriptionKey: "gradesync" as const,
+        description: "High-end academic management system engineered with .NET MAUI. Automates complex grade calculations and performance tracking, transforming academic data into intuitive visual insights with local SQLite persistence.",
+        stack: [".NET MAUI", "C#", "EF Core", "SQLite"],
+        link: "https://github.com/agussantinelli/GradeSync-Desktop",
+        status: "Work in Progress"
+    },
+    {
         title: "VUELTA F1NAL",
         descriptionKey: "vueltaf1nal" as const,
         description: "The ultimate F1 platform centralizing history, live telemetry, and a sophisticated prediction engine. Processes decades of data to generate race models, analyzing micro-sectors, weather impact, and mechanical reliability.",
@@ -123,14 +132,6 @@ const projects: Project[] = [
         description: "Advanced NBA statistics platform in Spanish. Centralizes live boxscores, historical performance analytics, and franchise wikis with high-performance hybrid rendering.",
         stack: ["SvelteKit 2", "Svelte 5", "TypeScript", "Fastify", "Drizzle ORM"],
         link: "https://github.com/agussantinelli/Promiedos-NBA-FrontEnd",
-        status: "Work in Progress"
-    },
-    {
-        title: "GradeSync Desktop",
-        descriptionKey: "gradesync" as const,
-        description: "High-end academic management system engineered with .NET MAUI. Automates complex grade calculations and performance tracking, transforming academic data into intuitive visual insights with local SQLite persistence.",
-        stack: [".NET MAUI", "C#", "EF Core", "SQLite"],
-        link: "https://github.com/agussantinelli/GradeSync-Desktop",
         status: "Work in Progress"
     }
 ];
