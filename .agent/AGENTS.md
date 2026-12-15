@@ -53,7 +53,8 @@ Las habilidades se organizan en **11 categorías** fijas para mantener el balanc
 10. **Agile & Workflows:** `Kanban`, `Semantic Commits`, `Role Rotation`, `CI/CD pipelines`
 11. **Computer Vision & AI:** `OpenCV`, `MediaPipe`, `NumPy`
 
-- Al incorporar una nueva tecnología relevante en un proyecto destacado, agregarla en la categoría correspondiente de `Skills.tsx` (y mantenerla sincronizada con `agussantinelli/README.md`).
+- Al incorporar una nueva tecnología relevante en un proyecto **terminado**, agregarla en la categoría correspondiente de `Skills.tsx` (y mantenerla sincronizada con `agussantinelli/README.md`).
+- **Exclusión de Work in Progress:** Salvo indicación en contrario del usuario, las tecnologías que pertenecen únicamente a proyectos en estado `Work in Progress` **no** se agregan al stack global de `Skills.tsx`.
 
 ---
 
