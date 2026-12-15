@@ -21,53 +21,53 @@ const projects: Project[] = [
     {
         title: "FinanzApp",
         descriptionKey: "finanzapp" as const,
-        description: "The definitive wealth dashboard for the Argentine investor. Consolidates assets (Crypto, stocks, CEDEARs, bonds) with real-time ARS/USD valuation, integrating AI for intelligent financial data parsing.",
-        stack: ["React 19", "ASP.NET Core 10", "EF Core 10", "SQL Server", "OpenRouter API"],
+        description: "Consolidated wealth dashboard for Argentine investors unifying crypto, local stocks, CEDEARs, and bonds with live ARS/USD valuation (MEP, CCL, Blue). Includes an AI assistant, smart Excel imports, and executive PDF/Excel reports.",
+        stack: ["React 19", "TypeScript", "ASP.NET Core 10", "EF Core 10", "SQL Server", "OpenRouter AI", "Playwright"],
         link: "#",
         isPrivate: true
     },
     {
         title: "MarketFlex",
         descriptionKey: "marketflex" as const,
-        description: "Adaptive E-commerce & Marketplace Ecosystem. Engineered a high-performance, polymorphic core designed for structural metamorphosis. Implements the '7-File Blueprint' and Astro's Islands Architecture.",
-        stack: ["Astro 5", "Hono", "Vitest", "Drizzle ORM", "React 19"],
+        description: "Polymorphic marketplace core engineered to adapt seamlessly across physical retail, professional services, and digital goods without rewriting the engine. Features selective hydration, social login, and a real-time streaming AI assistant.",
+        stack: ["Astro 5", "React 19", "Hono", "PostgreSQL", "Drizzle ORM", "OpenRouter AI", "Playwright"],
         link: "#",
         isPrivate: true
     },
     {
         title: "Sysacad Next",
         descriptionKey: "sysacad" as const,
-        description: "High-scale reengineering of the legacy UTN academic portal. Eliminates bureaucratic friction through a reactive architecture managing complex academic rules and peak concurrency.",
-        stack: ["Angular 19", "Spring Boot 3.5", "Java 21", "Hibernate", "Angular Material"],
+        description: "High-scale reengineering of the legacy UTN university portal built to eliminate bureaucratic friction during peak enrollment weeks. Automates prerequisite validation, interactive curriculum mapping, personalized schedules, and admin dashboards.",
+        stack: ["Angular 19", "TypeScript", "Java 21", "Spring Boot 3.5", "PostgreSQL", "Hibernate", "Cypress"],
         link: "https://github.com/agussantinelli/Sysacad-Next-FrontEnd"
     },
     {
         title: "TicketApp",
         descriptionKey: "ticketapp" as const,
-        description: "High-end marketplace for event ticketing. Features a custom SVG-based seat selection engine, secure Stripe integration, and automated e-ticket generation with QR codes.",
-        stack: ["React 19", "Node.js", "Express", "Prisma", "Stripe API"],
+        description: "High-demand event ticketing marketplace designed for frictionless checkout and zero data loss. Combines interactive seat-map selection, dynamic event management, global online payments, automated QR e-tickets, and AI user support.",
+        stack: ["React 19", "TypeScript", "Node.js", "Express", "Prisma", "MySQL", "Stripe API"],
         link: "https://github.com/agussantinelli/TicketApp-FrontEnd"
     },
     {
         title: "GitData",
         descriptionKey: "gitdata" as const,
-        description: "Full-stack analytical engine that extracts a developer's true 'Technical DNA'. Combines mathematical inference in Fastify and GraphQL queries to expose specialization patterns, achievements, and 'hidden gems' through interactive widgets and dynamic SVGs.",
-        stack: ["React 19", "Fastify", "TypeScript", "Vite", "GraphQL API"],
+        description: "Developer analytics engine that extracts a programmer's true 'Technical DNA' from GitHub history. Infers specialization patterns, coding habits, and code-life balance to generate real-time dynamic SVG dashboards and embeddable widgets.",
+        stack: ["React 19", "TypeScript", "Fastify", "GraphQL", "Octokit", "Vitest", "SVG Engine"],
         link: "https://github.com/agussantinelli/gitdata"
     },
     {
         title: "Actions By Signs",
         descriptionKey: "actions-by-signs" as const,
-        description: "Real-time Computer Vision & HCI engine turning standard webcams into touchless desktop interfaces. Combines dual-hand, face/iris, posture, and shape tracking to power 2D/3D air canvases, Air Mouse & blink control, and System Tray automation with Eco throttling.",
-        stack: ["Python 3.11", "OpenCV 5.1", "MediaPipe", "NumPy", "pytest"],
+        description: "Real-time touchless control engine turning any standard webcam into a hands-free desktop interface. Tracks hands, gaze, blinks, and posture to drive 2D/3D air canvases, Air Mouse gestures, blink scrolling, and background app automation.",
+        stack: ["Python 3.11", "OpenCV 5.1", "MediaPipe", "NumPy 2.4", "pystray", "Win32 ctypes", "pytest"],
         link: "#",
         isPrivate: true
     },
     {
         title: "Data By Frames",
         descriptionKey: "data-by-frames" as const,
-        description: "Real-time Computer Vision & AI engine analyzing live screen capture, video files, and RTSP streams at 1.0x with YOLOv8 ONNX, 2D Kalman tracking, and PyrLK optical flow. Powers broadcast football analytics (18D kits, possession, referees/GKs), urban traffic telemetry with 220 DPI PDF reports, and retail doorway flow & dwell time.",
-        stack: ["Python 3.11", "YOLOv8 ONNX", "OpenCV 5.1", "NumPy 2.4", "FPDF2"],
+        description: "Real-time video analytics engine processing live screen capture, MP4s, and RTSP streams at fluid 1.0x playback. Powers broadcast football tracking and possession, urban traffic alerts with speed and PDF reports, and retail doorway flow.",
+        stack: ["Python 3.11", "YOLOv8 ONNX", "OpenCV 5.1", "MediaPipe", "NumPy 2.4", "FPDF2", "pytest"],
         link: "#",
         demoLink: "https://agussantinelli.github.io/Data-By-Frames-Showcase/",
         isPrivate: true
@@ -75,37 +75,37 @@ const projects: Project[] = [
     {
         title: "BuyJugador",
         descriptionKey: "buyjugador" as const,
-        description: "Comprehensive retail management system for the gaming sector. Synchronizes inventory and sales across Blazor WASM and WinForms using Repository and Unit of Work patterns.",
-        stack: ["C#", ".NET 8", "Blazor WASM", "Windows Forms", "EF Core"],
+        description: "Multi-client retail and inventory management platform tailored for gaming and electronics stores. Synchronizes real-time stock, sales workflows, custom business charts, and automated PDF/PNG reports across unified Web and Desktop clients.",
+        stack: ["C#", ".NET 8", "Blazor WASM", "WinForms", "ASP.NET Core", "EF Core", "SQL Server"],
         link: "https://github.com/agussantinelli/ProyectoIDE-BuyJugador"
     },
     {
         title: "FinanzApp Desktop",
         descriptionKey: "finanzapp_desktop" as const,
-        description: "100% offline-first, Zero-Knowledge wealth manager for Windows 11. Built on .NET 10, WinUI 3, and local SQLite with dual ARS/USD valuation, latent & realized P&L, portfolio rebalance simulator, annual tax summary (AR), Windows Hello lock, Toast price alerts, and 208 automated tests.",
-        stack: ["WinUI 3", ".NET 10", "SQLite", "EF Core 10", "QuestPDF"],
+        description: "100% offline-first, Zero-Knowledge wealth manager for Windows 11 built for full data sovereignty. Tracks dual ARS/USD portfolios, latent and realized P&L, rebalancing simulations, Argentine tax summaries, price alerts, and Windows Hello lock.",
+        stack: ["C# 14", ".NET 10", "WinUI 3", "EF Core 10", "SQLite", "QuestPDF", "xUnit"],
         link: "#",
         isPrivate: true
     },
     {
         title: "ImpulsaMe",
         descriptionKey: "impulsame" as const,
-        description: "Secure community-driven crowdfunding platform. Implements a robust project lifecycle state machine and a handcrafted JDBC persistence layer for optimized performance.",
-        stack: ["Java", "Jakarta EE", "JSP", "Apache Tomcat", "Stripe API"],
+        description: "Community-driven crowdfunding platform enabling entrepreneurs to pitch projects and receive transparent social funding. Features full project lifecycle tracking, real-time funding progress, anti-fraud validation, and administrative moderation.",
+        stack: ["Java", "Jakarta EE 10", "Servlets & JSP", "Apache Tomcat", "MySQL", "Maven", "Stripe API"],
         link: "https://github.com/agussantinelli/ImpulsaMe-Java"
     },
     {
         title: "Ahorcado",
         descriptionKey: "ahorcado" as const,
-        description: "A modern, interactive, and reactive version of the classic Hangman game, conceived as an integrative university project to showcase rigorous software engineering practices.",
-        stack: ["TypeScript", "HTML5/CSS3", "Vite", "TDD", "ATDD"],
+        description: "Interactive, reactive reimagining of the classic Hangman game built as an integrative software engineering showcase. Follows a strict 'no test, no code' workflow with executable specifications, clean domain isolation, and automated deployment.",
+        stack: ["TypeScript", "Vite", "HTML5/CSS3", "Double Loop TDD", "BDD / Gherkin", "Playwright", "Vitest"],
         link: "https://github.com/martin-ratti/TP-Ahorcado"
     },
     {
         title: "EstacionAR",
         descriptionKey: "estacionar" as const,
-        description: "Native Android parking reservation ecosystem migrated from React Native to Kotlin + Jetpack Compose for peak performance, backed by a 15-module Express 5 + Prisma API. Features hybrid Google Maps/OSM, Mercado Pago, Google Wallet, CameraX QR check-in/out, FCM, and AES-256-GCM offline resilience.",
-        stack: ["Kotlin", "Jetpack Compose", "Express 5", "Prisma", "PostgreSQL"],
+        description: "Native Android smart parking ecosystem connecting drivers, garage owners, and admins in Argentine cities. Combines hybrid maps, live pricing, digital payments, Google Wallet passes, live QR check-in/out, and encrypted offline garage access.",
+        stack: ["Kotlin", "Jetpack Compose", "Express 5", "Prisma", "PostgreSQL", "Mercado Pago", "Firebase FCM"],
         link: "#",
         status: "Work in Progress",
         isPrivate: true
@@ -113,24 +113,24 @@ const projects: Project[] = [
     {
         title: "GradeSync Desktop",
         descriptionKey: "gradesync" as const,
-        description: "High-end academic management system engineered with .NET MAUI. Automates complex grade calculations and performance tracking, transforming academic data into intuitive visual insights with local SQLite persistence.",
-        stack: [".NET MAUI", "C#", "EF Core", "SQLite"],
+        description: "Personal academic management suite empowering university students to monitor their degree progress effortlessly. Automates GPA calculations, smart subject grouping, visual performance dashboards, and reliable offline-first record tracking.",
+        stack: [".NET MAUI", "C# 12", "XAML", "MVVM", "EF Core", "SQLite", "Cross-Platform"],
         link: "https://github.com/agussantinelli/GradeSync-Desktop",
         status: "Work in Progress"
     },
     {
         title: "VUELTA F1NAL",
         descriptionKey: "vueltaf1nal" as const,
-        description: "The ultimate F1 platform centralizing history, live telemetry, and a sophisticated prediction engine. Processes decades of data to generate race models, analyzing micro-sectors, weather impact, and mechanical reliability.",
-        stack: ["Kotlin", "Jetpack Compose", "Ktor", "Gradle", "Android"],
+        description: "Modern Formula 1 statistics platform and visual wiki uniting live race telemetry with decades of records since 1950. Delivers sector-by-sector analysis, constructor histories, and predictive models for podium probabilities and pit windows.",
+        stack: ["Kotlin Multiplatform", "Jetpack Compose", "Ktor", "WebSockets", "Serialization", "Gradle", "Android"],
         link: "https://github.com/agussantinelli/VUELTA-F1NAL",
         status: "Work in Progress"
     },
     {
         title: "Promiedos NBA",
         descriptionKey: "promiedos" as const,
-        description: "Advanced NBA statistics platform in Spanish. Centralizes live boxscores, historical performance analytics, and franchise wikis with high-performance hybrid rendering.",
-        stack: ["SvelteKit 2", "Svelte 5", "TypeScript", "Fastify", "Drizzle ORM"],
+        description: "Spanish-language NBA statistics hub and visual wiki built for fast exploration of live games and league history. Centralizes live boxscores, advanced player analytics, daily schedules, career milestones, and interactive franchise records.",
+        stack: ["SvelteKit 2", "Svelte 5", "TypeScript", "Fastify 5", "PostgreSQL", "Drizzle ORM", "SSR"],
         link: "https://github.com/agussantinelli/Promiedos-NBA-FrontEnd",
         status: "Work in Progress"
     }
