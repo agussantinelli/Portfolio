@@ -215,7 +215,7 @@ export default function Projects() {
                                     elevation={0}
                                     className="project-card"
                                 >
-                                    <CardContent sx={{ flexGrow: 1, p: 3, pb: 1 }}>
+                                    <CardContent className="project-card-content" sx={{ flexGrow: 1, p: 3, pb: 2 }}>
                                         <Typography
                                             variant="h5"
                                             className="project-card-title"
@@ -228,7 +228,7 @@ export default function Projects() {
                                         >
                                             {language === 'en' ? project.description : t.projects.descriptions[project.descriptionKey]}
                                         </Typography>
-                                        <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 0.8 }}>
+                                        <Box className="project-card-stack">
                                             {project.stack ? (
                                                 project.stack.map((tech) => (
                                                     <Chip
