@@ -13,6 +13,7 @@ interface Project {
     stack: string[] | null;
     link: string;
     demoLink?: string;
+    liveLink?: string;
     status?: string;
     isPrivate?: boolean;
 }
@@ -21,9 +22,10 @@ const projects: Project[] = [
     {
         title: "FinanzApp",
         descriptionKey: "finanzapp" as const,
-        description: "Consolidated wealth dashboard for Argentine investors unifying crypto, local stocks, CEDEARs, and bonds with live ARS/USD valuation (MEP, CCL, Blue). Includes an AI assistant, smart Excel imports, and executive PDF/Excel reports.",
-        stack: ["React 19", "TypeScript", "ASP.NET Core 10", "EF Core 10", "SQL Server", "OpenRouter AI", "Playwright"],
+        description: "Consolidated wealth dashboard for Argentine investors unifying crypto, stocks, CEDEARs, and bonds with live ARS/USD valuation (MEP, CCL, Blue). Includes realized P&L, portfolio rebalancing, tax summaries, FinanzAI, RSS news, and PDF/Excel reports.",
+        stack: ["React 19", ".NET 10", "TanStack Query", "EF Core 10", "Vercel", "Railway", "Sentry"],
         link: "#",
+        liveLink: "https://finanzapp-arg.vercel.app",
         isPrivate: true
     },
     {
@@ -278,6 +280,16 @@ export default function Projects() {
                                                         className="btn-explore"
                                                     >
                                                         Showcase <span className="arrow">↗</span>
+                                                    </Button>
+                                                )}
+                                                {project.liveLink && (
+                                                    <Button
+                                                        disableRipple
+                                                        href={project.liveLink}
+                                                        target="_blank"
+                                                        className="btn-explore"
+                                                    >
+                                                        Live Page <span className="arrow">↗</span>
                                                     </Button>
                                                 )}
                                             </>
