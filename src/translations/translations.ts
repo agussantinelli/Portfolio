@@ -30,7 +30,7 @@ export const translations = {
             stackUndefined: 'Stack not defined yet',
             privateRepo: 'Private Repository',
             descriptions: {
-                finanzapp: 'Consolidated wealth dashboard for Argentine investors unifying crypto, local stocks, CEDEARs, and bonds with live ARS/USD valuation (MEP, CCL, Blue). Includes an AI assistant, smart Excel imports, and executive PDF/Excel reports.',
+                finanzapp: 'Consolidated wealth dashboard for Argentine investors unifying crypto, stocks, CEDEARs, and bonds with live ARS/USD valuation (MEP, CCL, Blue). Includes realized P&L, portfolio rebalancing, tax summaries, FinanzAI, RSS news, and PDF/Excel reports.',
                 marketflex: 'Polymorphic marketplace core engineered to adapt seamlessly across physical retail, professional services, and digital goods without rewriting the engine. Features selective hydration, social login, and a real-time streaming AI assistant.',
                 sysacad: 'High-scale reengineering of the legacy UTN university portal built to eliminate bureaucratic friction during peak enrollment weeks. Automates prerequisite validation, interactive curriculum mapping, personalized schedules, and admin dashboards.',
                 ticketapp: 'High-demand event ticketing marketplace designed for frictionless checkout and zero data loss. Combines interactive seat-map selection, dynamic event management, global online payments, automated QR e-tickets, and AI user support.',
@@ -99,7 +99,7 @@ export const translations = {
             stackUndefined: 'Stack no definido aún',
             privateRepo: 'Repositorio Privado',
             descriptions: {
-                finanzapp: 'Dashboard patrimonial consolidado para el inversor argentino que unifica cripto, acciones, CEDEARs y bonos con valuación ARS/USD en vivo (MEP, CCL, Blue). Incluye asistente con IA, importación inteligente de Excel y reportes ejecutivos PDF/Excel.',
+                finanzapp: 'Dashboard patrimonial consolidado para el inversor argentino que unifica cripto, acciones, CEDEARs y bonos con valuación ARS/USD en vivo (MEP, CCL, Blue). Incluye P&L realizado, rebalanceo, resumen impositivo, FinanzAI, noticias y reportes PDF/Excel.',
                 marketflex: 'Núcleo polimórfico de marketplace diseñado para adaptarse sin reescritura a retail físico, servicios profesionales y bienes digitales. Incorpora carga ultra-rápida, login social y un asistente cognitivo con respuestas en streaming.',
                 sysacad: 'Reingeniería a gran escala del portal universitario de la UTN creada para eliminar fricciones en semanas pico de inscripción. Automatiza correlatividades, mapa interactivo del plan de estudios, horarios personalizados y paneles de gestión.',
                 ticketapp: 'Marketplace de ticketing para eventos de alta demanda enfocado en compras ágiles y cero pérdida de datos. Combina selección interactiva de asientos, gestión dinámica de eventos, pagos globales, e-tickets con QR y soporte asistido por IA.',
