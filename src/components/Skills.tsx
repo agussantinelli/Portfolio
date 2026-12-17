@@ -23,7 +23,7 @@ const skills = [
     },
     {
         category: 'Databases & ORMs',
-        items: ['PostgreSQL', 'MySQL', 'SQL Server', 'SQLite', 'Prisma', 'Drizzle ORM', 'EF Core', 'Hibernate', 'ADO.NET']
+        items: ['PostgreSQL', 'MySQL', 'SQL Server', 'SQLite', 'Cloudinary', 'Prisma', 'Drizzle ORM', 'EF Core 10', 'Hibernate', 'ADO.NET']
     },
     {
         category: 'Testing Ecosystem',
@@ -31,11 +31,11 @@ const skills = [
     },
     {
         category: 'UI & State',
-        items: ['TanStack Query', 'Nanostores', 'Zustand', 'Material UI', 'CSS Modules']
+        items: ['TanStack Query & Virtual', 'Nanostores', 'Zustand', 'Material UI', 'CSS Modules', 'Chart.js', 'Streamdown']
     },
     {
         category: 'DevOps & Deployment',
-        items: ['GitHub Actions', 'Docker', 'Maven', 'Railway', 'Vercel', 'SonarQube']
+        items: ['GitHub Actions', 'Docker', 'Maven', 'Railway', 'Vercel', 'MonsterASP.NET', 'Sentry', 'SonarQube']
     },
     {
         category: 'Software Engineering',
