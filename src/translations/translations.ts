@@ -44,7 +44,7 @@ export const translations = {
                 estacionar: 'Native Android smart parking ecosystem connecting drivers, garage owners, and admins in Argentine cities. Combines hybrid maps, live pricing, digital payments, Google Wallet passes, live QR check-in/out, and encrypted offline garage access.',
                 gradesync: 'Personal academic management suite empowering university students to monitor their degree progress effortlessly. Automates GPA calculations, smart subject grouping, visual performance dashboards, and reliable offline-first record tracking.',
                 vueltaf1nal: 'Modern Formula 1 statistics platform and visual wiki uniting live race telemetry with decades of records since 1950. Delivers sector-by-sector analysis, constructor histories, and predictive models for podium probabilities and pit windows.',
-                promiedos: 'Spanish-language NBA statistics hub and visual wiki built for fast exploration of live games and league history. Centralizes live boxscores, advanced player analytics, daily schedules, career milestones, and interactive franchise records.'
+                promiedos: 'Spanish-language NBA and FIBA statistics hub inspired by Promiedos, built for instant exploration of live scores and basketball history. Centralizes real-time boxscores, advanced analytics, iconic squads, interactive arenas, and curated league stories.'
             }
         },
         contact: {
@@ -113,7 +113,7 @@ export const translations = {
                 estacionar: 'Ecosistema nativo Android de estacionamiento inteligente que conecta conductores, dueños de cocheras y administradores. Integra mapas híbridos, cotización en vivo, pagos digitales, Google Wallet, escáner QR en vivo y acceso offline cifrado en subsuelos.',
                 gradesync: 'Sistema personal de gestión académica que ayuda a estudiantes universitarios a seguir su carrera sin esfuerzo. Automatiza el cálculo de promedios, agrupación inteligente de materias, tableros de rendimiento y registro confiable sin conexión.',
                 vueltaf1nal: 'Plataforma moderna de estadísticas y wiki visual de Fórmula 1 que une telemetría en vivo con registros históricos desde 1950. Ofrece análisis por sector, historia de escuderías y modelos predictivos de podios y ventanas de paradas en boxes.',
-                promiedos: 'Portal moderno de estadísticas NBA en español pensado para explorar partidos en vivo e historia de la liga con fluidez. Centraliza boxscores en directo, analítica avanzada de jugadores, calendario diario, logros históricos y récords de franquicias.'
+                promiedos: 'Portal de estadísticas NBA y FIBA en español inspirado en Promiedos, pensado para consultar resultados en vivo e historia al instante. Centraliza boxscores, analítica avanzada, equipos icónicos, estadios interactivos y crónicas históricas.'
             }
         },
         contact: {

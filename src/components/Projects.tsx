@@ -113,19 +113,19 @@ const projects: Project[] = [
         isPrivate: true
     },
     {
+        title: "Promiedos NBA",
+        descriptionKey: "promiedos" as const,
+        description: "Spanish-language NBA and FIBA statistics hub inspired by Promiedos, built for instant exploration of live scores and basketball history. Centralizes real-time boxscores, advanced analytics, iconic squads, interactive arenas, and curated league stories.",
+        stack: ["SvelteKit 2", "Svelte 5", "Bun", "Elysia", "Kysely", "PostgreSQL", "Eden Treaty"],
+        link: "https://github.com/agussantinelli/Promiedos-NBA-FrontEnd",
+        status: "Work in Progress"
+    },
+    {
         title: "GradeSync Desktop",
         descriptionKey: "gradesync" as const,
         description: "Personal academic management suite empowering university students to monitor their degree progress effortlessly. Automates GPA calculations, smart subject grouping, visual performance dashboards, and reliable offline-first record tracking.",
         stack: [".NET MAUI", "C# 12", "XAML", "MVVM", "EF Core", "SQLite", "Cross-Platform"],
         link: "https://github.com/agussantinelli/GradeSync-Desktop",
-        status: "Work in Progress"
-    },
-    {
-        title: "Promiedos NBA",
-        descriptionKey: "promiedos" as const,
-        description: "Spanish-language NBA statistics hub and visual wiki built for fast exploration of live games and league history. Centralizes live boxscores, advanced player analytics, daily schedules, career milestones, and interactive franchise records.",
-        stack: ["SvelteKit 2", "Svelte 5", "TypeScript", "Fastify 5", "PostgreSQL", "Drizzle ORM", "SSR"],
-        link: "https://github.com/agussantinelli/Promiedos-NBA-FrontEnd",
         status: "Work in Progress"
     },
     {
