@@ -115,7 +115,7 @@ const projects: Project[] = [
     {
         title: "Promiedos NBA",
         descriptionKey: "promiedos" as const,
-        description: "Spanish-language NBA and FIBA statistics hub inspired by Promiedos, built for instant exploration of live scores and basketball history. Centralizes real-time boxscores, advanced analytics, iconic squads, interactive arenas, and curated league stories.",
+        description: "Spanish-language NBA statistics hub inspired by Promiedos for instant live scores, boxscores, and deep basketball history. Features an MVP Tracker, dynamic Playoff Bracket, interactive arena maps, 632 player bios, and curated NBA/ABA archives.",
         stack: ["SvelteKit 2", "Svelte 5", "Bun", "Elysia", "Kysely", "PostgreSQL", "Eden Treaty"],
         link: "https://github.com/agussantinelli/Promiedos-NBA-FrontEnd",
         status: "Work in Progress"
