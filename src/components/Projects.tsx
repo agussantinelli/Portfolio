@@ -29,6 +29,15 @@ const projects: Project[] = [
         isPrivate: true
     },
     {
+        title: "Promiedos NBA",
+        descriptionKey: "promiedos" as const,
+        description: "Spanish-language basketball hub inspired by Promiedos for instant live NBA & LNB scores, boxscores, and deep history. Features an MVP Tracker, interactive Bracket Challenge with PNG/PDF export, arena maps, and FIBA World Cup archives.",
+        stack: ["SvelteKit 2", "Svelte 5", "Bun", "Elysia", "Kysely", "PostgreSQL", "Eden Treaty"],
+        link: "#",
+        liveLink: "https://promiedos-nba.en-vivo.workers.dev",
+        isPrivate: true
+    },
+    {
         title: "MarketFlex",
         descriptionKey: "marketflex" as const,
         description: "Polymorphic marketplace core engineered to adapt seamlessly across physical retail, professional services, and digital goods without rewriting the engine. Features selective hydration, social login, and a real-time streaming AI assistant.",
@@ -110,15 +119,6 @@ const projects: Project[] = [
         stack: ["Kotlin", "Jetpack Compose", "Express 5", "Prisma", "PostgreSQL", "Mercado Pago", "Firebase FCM"],
         link: "#",
         status: "Work in Progress",
-        isPrivate: true
-    },
-    {
-        title: "Promiedos NBA",
-        descriptionKey: "promiedos" as const,
-        description: "Spanish-language basketball hub inspired by Promiedos for instant live NBA & LNB scores, boxscores, and deep history. Features an MVP Tracker, interactive Bracket Challenge with PNG/PDF export, arena maps, and FIBA World Cup archives.",
-        stack: ["SvelteKit 2", "Svelte 5", "Bun", "Elysia", "Kysely", "PostgreSQL", "Eden Treaty"],
-        link: "#",
-        liveLink: "https://promiedos-nba.en-vivo.workers.dev",
         isPrivate: true
     },
     {
