@@ -11,23 +11,23 @@ const skills = [
     },
     {
         category: 'Backend & Infrastructure',
-        items: ['Node.js', 'Fastify', 'Hono', 'Express', 'ASP.NET Core', 'Spring Boot', 'Jakarta EE']
+        items: ['Node.js', 'Bun', 'Elysia', 'Fastify', 'Hono', 'Express', 'ASP.NET Core', 'Spring Boot', 'Jakarta EE']
     },
     {
         category: 'Frontend, Mobile & Desktop',
-        items: ['React', 'Astro', 'Next.js', 'Angular', 'React Native', 'WinUI 3', 'Blazor WASM', 'Windows Forms']
+        items: ['React', 'SvelteKit', 'Svelte 5', 'Astro', 'Next.js', 'Angular', 'React Native', 'WinUI 3', 'Blazor WASM', 'Windows Forms']
     },
     {
         category: 'Strategy, Architecture & Logic',
-        items: ['Clean Architecture', 'MVVM', 'Minimal APIs', '7-File Blueprint', 'Islands Architecture', 'Modular Monolith', 'Zod (Strict)', 'JWT / JWE (Auth)', 'OpenAPI (Swagger)']
+        items: ['Clean Architecture', 'MVVM', 'Minimal APIs', '7-File Blueprint', 'Islands Architecture', 'Modular Monolith', 'Zod (Strict)', 'TypeBox', 'Eden Treaty', 'JWT / JWE (Auth)', 'OpenAPI (Swagger)']
     },
     {
         category: 'Databases & ORMs',
-        items: ['PostgreSQL', 'MySQL', 'SQL Server', 'SQLite', 'Cloudinary', 'Prisma', 'Drizzle ORM', 'EF Core', 'Hibernate', 'ADO.NET']
+        items: ['PostgreSQL', 'MySQL', 'SQL Server', 'SQLite', 'Cloudinary', 'Kysely', 'Prisma', 'Drizzle ORM', 'EF Core', 'Hibernate', 'ADO.NET']
     },
     {
         category: 'Testing Ecosystem',
-        items: ['Playwright (E2E)', 'Cypress (E2E)', 'Vitest', 'MSW', 'Testing Library', 'Jest', 'xUnit', 'Moq', 'pytest', 'JUnit', 'Mockito', 'Jasmine', 'Karma']
+        items: ['Playwright (E2E)', 'Cypress (E2E)', 'Vitest', 'Bun Test', 'MSW', 'Testing Library', 'Jest', 'xUnit', 'Moq', 'pytest', 'JUnit', 'Mockito', 'Jasmine', 'Karma']
     },
     {
         category: 'UI & State',
@@ -35,7 +35,7 @@ const skills = [
     },
     {
         category: 'DevOps & Deployment',
-        items: ['GitHub Actions', 'Docker', 'Maven', 'Railway', 'Vercel', 'MonsterASP.NET', 'Sentry', 'SonarQube']
+        items: ['GitHub Actions', 'Cloudflare Workers', 'Docker', 'Maven', 'Railway', 'Vercel', 'MonsterASP.NET', 'Sentry', 'SonarQube']
     },
     {
         category: 'Software Engineering',
