@@ -60,11 +60,19 @@ const projects: Project[] = [
         link: "https://github.com/agussantinelli/TicketApp-FrontEnd"
     },
     {
-        title: "GitData",
-        descriptionKey: "gitdata" as const,
-        description: "Developer analytics engine that extracts a programmer's true 'Technical DNA' from GitHub history. Infers specialization patterns, coding habits, and code-life balance to generate real-time dynamic SVG dashboards and embeddable widgets.",
-        stack: ["React 19", "TypeScript", "Fastify", "GraphQL", "Octokit", "Vitest", "SVG Engine"],
-        link: "https://github.com/agussantinelli/gitdata"
+        title: "BuyJugador",
+        descriptionKey: "buyjugador" as const,
+        description: "Multi-client retail and inventory management platform tailored for gaming and electronics stores. Synchronizes real-time stock, sales workflows, custom business charts, and automated PDF/PNG reports across unified Web and Desktop clients.",
+        stack: ["C#", ".NET 8", "Blazor WASM", "WinForms", "ASP.NET Core", "EF Core", "SQL Server"],
+        link: "https://github.com/agussantinelli/ProyectoIDE-BuyJugador"
+    },
+    {
+        title: "FinanzApp Desktop",
+        descriptionKey: "finanzapp_desktop" as const,
+        description: "100% offline-first, Zero-Knowledge wealth manager for Windows 11 built for full data sovereignty. Tracks dual ARS/USD portfolios, latent and realized P&L, rebalancing simulations, Argentine tax summaries, price alerts, and Windows Hello lock.",
+        stack: ["C# 14", ".NET 10", "WinUI 3", "EF Core 10", "SQLite", "QuestPDF", "xUnit"],
+        link: "#",
+        isPrivate: true
     },
     {
         title: "Actions By Signs",
@@ -84,26 +92,18 @@ const projects: Project[] = [
         isPrivate: true
     },
     {
-        title: "BuyJugador",
-        descriptionKey: "buyjugador" as const,
-        description: "Multi-client retail and inventory management platform tailored for gaming and electronics stores. Synchronizes real-time stock, sales workflows, custom business charts, and automated PDF/PNG reports across unified Web and Desktop clients.",
-        stack: ["C#", ".NET 8", "Blazor WASM", "WinForms", "ASP.NET Core", "EF Core", "SQL Server"],
-        link: "https://github.com/agussantinelli/ProyectoIDE-BuyJugador"
-    },
-    {
-        title: "FinanzApp Desktop",
-        descriptionKey: "finanzapp_desktop" as const,
-        description: "100% offline-first, Zero-Knowledge wealth manager for Windows 11 built for full data sovereignty. Tracks dual ARS/USD portfolios, latent and realized P&L, rebalancing simulations, Argentine tax summaries, price alerts, and Windows Hello lock.",
-        stack: ["C# 14", ".NET 10", "WinUI 3", "EF Core 10", "SQLite", "QuestPDF", "xUnit"],
-        link: "#",
-        isPrivate: true
-    },
-    {
         title: "ImpulsaMe",
         descriptionKey: "impulsame" as const,
         description: "Community-driven crowdfunding platform enabling entrepreneurs to pitch projects and receive transparent social funding. Features full project lifecycle tracking, real-time funding progress, anti-fraud validation, and administrative moderation.",
         stack: ["Java", "Jakarta EE 10", "Servlets & JSP", "Apache Tomcat", "MySQL", "Maven", "Stripe API"],
         link: "https://github.com/agussantinelli/ImpulsaMe-Java"
+    },
+    {
+        title: "GitData",
+        descriptionKey: "gitdata" as const,
+        description: "Developer analytics engine that extracts a programmer's true 'Technical DNA' from GitHub history. Infers specialization patterns, coding habits, and code-life balance to generate real-time dynamic SVG dashboards and embeddable widgets.",
+        stack: ["React 19", "TypeScript", "Fastify", "GraphQL", "Octokit", "Vitest", "SVG Engine"],
+        link: "https://github.com/agussantinelli/gitdata"
     },
     {
         title: "Ahorcado",
@@ -122,19 +122,19 @@ const projects: Project[] = [
         isPrivate: true
     },
     {
-        title: "GradeSync Desktop",
-        descriptionKey: "gradesync" as const,
-        description: "Personal academic management suite empowering university students to monitor their degree progress effortlessly. Automates GPA calculations, smart subject grouping, visual performance dashboards, and reliable offline-first record tracking.",
-        stack: [".NET MAUI", "C# 12", "XAML", "MVVM", "EF Core", "SQLite", "Cross-Platform"],
-        link: "https://github.com/agussantinelli/GradeSync-Desktop",
-        status: "Work in Progress"
-    },
-    {
         title: "VUELTA F1NAL",
         descriptionKey: "vueltaf1nal" as const,
         description: "Modern Formula 1 statistics platform and visual wiki uniting live race telemetry with decades of records since 1950. Delivers sector-by-sector analysis, constructor histories, and predictive models for podium probabilities and pit windows.",
         stack: ["Kotlin Multiplatform", "Jetpack Compose", "Ktor", "WebSockets", "Serialization", "Gradle", "Android"],
         link: "https://github.com/agussantinelli/VUELTA-F1NAL",
+        status: "Work in Progress"
+    },
+    {
+        title: "GradeSync Desktop",
+        descriptionKey: "gradesync" as const,
+        description: "Personal academic management suite empowering university students to monitor their degree progress effortlessly. Automates GPA calculations, smart subject grouping, visual performance dashboards, and reliable offline-first record tracking.",
+        stack: [".NET MAUI", "C# 12", "XAML", "MVVM", "EF Core", "SQLite", "Cross-Platform"],
+        link: "https://github.com/agussantinelli/GradeSync-Desktop",
         status: "Work in Progress"
     }
 ];
