@@ -103,14 +103,16 @@ const projects: Project[] = [
         descriptionKey: "gitdata" as const,
         description: "Developer analytics engine that extracts a programmer's true 'Technical DNA' from GitHub history. Infers specialization patterns, coding habits, and code-life balance to generate real-time dynamic SVG dashboards and embeddable widgets.",
         stack: ["React 19", "TypeScript", "Fastify", "GraphQL", "Octokit", "Vitest", "SVG Engine"],
-        link: "https://github.com/agussantinelli/gitdata"
+        link: "https://github.com/agussantinelli/gitdata",
+        demoLink: "https://git-data-web.vercel.app"
     },
     {
         title: "Ahorcado",
         descriptionKey: "ahorcado" as const,
         description: "Interactive, reactive reimagining of the classic Hangman game built as an integrative software engineering showcase. Follows a strict 'no test, no code' workflow with executable specifications, clean domain isolation, and automated deployment.",
         stack: ["TypeScript", "Vite", "HTML5/CSS3", "Double Loop TDD", "BDD / Gherkin", "Playwright", "Vitest"],
-        link: "https://github.com/martin-ratti/TP-Ahorcado"
+        link: "https://github.com/martin-ratti/TP-Ahorcado",
+        liveLink: "https://martin-ratti.github.io/TP-Ahorcado"
     },
     {
         title: "EstacionAR",
@@ -295,14 +297,36 @@ export default function Projects() {
                                                 )}
                                             </>
                                         ) : (
-                                            <Button
-                                                disableRipple
-                                                href={project.link}
-                                                target="_blank"
-                                                className="btn-explore"
-                                            >
-                                                {t.projects.explore} <span className="arrow">↗</span>
-                                            </Button>
+                                            <>
+                                                <Button
+                                                    disableRipple
+                                                    href={project.link}
+                                                    target="_blank"
+                                                    className="btn-explore"
+                                                >
+                                                    {t.projects.explore} <span className="arrow">↗</span>
+                                                </Button>
+                                                {project.demoLink && (
+                                                    <Button
+                                                        disableRipple
+                                                        href={project.demoLink}
+                                                        target="_blank"
+                                                        className="btn-explore"
+                                                    >
+                                                        Showcase <span className="arrow">↗</span>
+                                                    </Button>
+                                                )}
+                                                {project.liveLink && (
+                                                    <Button
+                                                        disableRipple
+                                                        href={project.liveLink}
+                                                        target="_blank"
+                                                        className="btn-explore"
+                                                    >
+                                                        Live Page <span className="arrow">↗</span>
+                                                    </Button>
+                                                )}
+                                            </>
                                         )}
                                     </CardActions>
                                 </Card>
