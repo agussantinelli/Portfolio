@@ -64,7 +64,7 @@ const projects: Project[] = [
         descriptionKey: "buyjugador" as const,
         description: "Multi-client retail and inventory management platform tailored for gaming and electronics stores. Synchronizes real-time stock, sales workflows, custom business charts, and automated PDF/PNG reports across unified Web and Desktop clients.",
         stack: ["C#", ".NET 8", "Blazor WASM", "WinForms", "ASP.NET Core", "EF Core", "SQL Server"],
-        link: "https://github.com/agussantinelli/ProyectoIDE-BuyJugador"
+        link: "https://github.com/agussantinelli/BuyJugador"
     },
     {
         title: "FinanzApp Desktop",
