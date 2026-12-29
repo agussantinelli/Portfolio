@@ -107,14 +107,6 @@ const projects: Project[] = [
         demoLink: "https://git-data-web.vercel.app"
     },
     {
-        title: "Ahorcado",
-        descriptionKey: "ahorcado" as const,
-        description: "Interactive, reactive reimagining of the classic Hangman game built as an integrative software engineering showcase. Follows a strict 'no test, no code' workflow with executable specifications, clean domain isolation, and automated deployment.",
-        stack: ["TypeScript", "Vite", "HTML5/CSS3", "Double Loop TDD", "BDD / Gherkin", "Playwright", "Vitest"],
-        link: "https://github.com/martin-ratti/TP-Ahorcado",
-        liveLink: "https://martin-ratti.github.io/TP-Ahorcado"
-    },
-    {
         title: "EstacionAR",
         descriptionKey: "estacionar" as const,
         description: "Native Android smart parking ecosystem connecting drivers, garage owners, and admins in Argentine cities. Combines hybrid maps, live pricing, digital payments, Google Wallet passes, live QR check-in/out, and encrypted offline garage access.",
