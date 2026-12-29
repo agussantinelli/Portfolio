@@ -80,6 +80,7 @@ const projects: Project[] = [
         description: "Real-time touchless control engine turning any standard webcam into a hands-free desktop interface. Tracks hands, gaze, blinks, and posture to drive 2D/3D air canvases, Air Mouse gestures, blink scrolling, and background app automation.",
         stack: ["Python 3.11", "OpenCV 5.1", "MediaPipe", "NumPy 2.4", "pystray", "Win32 ctypes", "pytest"],
         link: "#",
+        demoLink: "https://agussantinelli.github.io/Actions-By-Signs-Showcase/",
         isPrivate: true
     },
     {
