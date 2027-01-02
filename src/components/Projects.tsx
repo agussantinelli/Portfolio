@@ -41,7 +41,7 @@ const projects: Project[] = [
         title: "MarketFlex",
         descriptionKey: "marketflex" as const,
         description: "Polymorphic marketplace core engineered to adapt seamlessly across physical retail, professional services, and digital goods without rewriting the engine. Features selective hydration, social login, and a real-time streaming AI assistant.",
-        stack: ["Astro 5", "React 19", "Hono", "PostgreSQL", "Drizzle ORM", "OpenRouter AI", "Playwright"],
+        stack: ["Astro 7", "React 19", "Hono 5", "Drizzle ORM", "OpenRouter AI", "Playwright", "Mercado Pago API"],
         link: "#",
         isPrivate: true
     },
